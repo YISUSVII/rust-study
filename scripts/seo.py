@@ -114,7 +114,7 @@ def process(args) -> int:
     for path in sorted(docs.rglob("*.html")):
         rel = path.relative_to(docs).as_posix()
         text = path.read_text()
-        noindex = path.name == "404.html"
+        noindex = path.name == "404.html" or rel in getattr(args, "noindex", [])
         title, description = page_info(text, args.description)
         canonical = canonical_for(args.base, rel)
         text = BLOCK_RE.sub("", text)
@@ -158,6 +158,7 @@ def main() -> int:
     parser.add_argument("--description", required=True)
     parser.add_argument("--repo-url", required=True)
     parser.add_argument("--og-image", default="assets/og.png", help="path relative to docs/")
+    parser.add_argument("--noindex", nargs="*", default=[], help="pages (relative to docs/) to keep out of search, e.g. placeholders")
     args = parser.parse_args()
     args.slug = args.base.strip("/")
     return process(args)
