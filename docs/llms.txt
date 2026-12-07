@@ -1,0 +1,84 @@
+# Rust Study
+
+> Progressive, hands-on Rust course from zero to ninja: chapters, exercises, starter code and reference solutions.
+
+Written in English by yisusvii. Source: https://github.com/YISUSVII/rust-study. Part of the study sites published at https://yisusvii.github.io/ (blog index: https://yisusvii.github.io/llms.txt).
+
+## Pages
+- [Course guide · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/guide.html): A progressive, hands-on Rust course from zero to ninja: chapters, exercises, starter code and reference solutions.
+- [Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/): A progressive, hands-on Rust course from zero to ninja: chapters, exercises, starter code and reference solutions.
+- [Resources · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/resources.html): A progressive, hands-on Rust course from zero to ninja: chapters, exercises, starter code and reference solutions.
+
+## Exercises
+- [01 · Temperature Converter · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/01-temperature-converter.html): Convert Celsius to Fahrenheit and Fahrenheit to Celsius.
+- [02 · Rectangle Area Calculator · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/02-rectangle-area.html): Compute area from width and height.
+- [03 · Basic Calculator · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/03-basic-calculator.html): Create reusable arithmetic functions.
+- [04 · Unit Converter · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/04-unit-converter.html): Convert kilometers to miles and back.
+- [05 · FizzBuzz · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/05-fizzbuzz.html): Practice conditional branching in loops.
+- [06 · Fibonacci Sequence · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/06-fibonacci.html): Generate first `n` Fibonacci numbers.
+- [07 · Prime Number Checker · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/07-prime-checker.html): Determine if a number is prime.
+- [08 · Reusable Functions Calculator · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/08-reusable-calculator.html): Split calculator logic into reusable functions.
+- [09 · Move vs Clone · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/09-move-vs-clone.html): Understand ownership moves and fix compiler error `E0382`.
+- [10 · Mutable Borrowing String Editor · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/10-mutable-borrowing.html): Fix borrowing issues while updating a `String`.
+- [11 · User Model · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/11-user-model.html): Model a user with a struct, an associated constructor, and methods.
+- [12 · Rectangle Model · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/12-rectangle-model.html): Add behavior to a `Rectangle` struct using methods and associated functions.
+- [13 · Bank Account · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/13-bank-account.html): Protect an account's invariants by validating operations with `Result`.
+- [14 · Order State Machine · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/14-state-machine.html): Model an order lifecycle where only valid transitions are allowed.
+- [15 · Traffic Light Enum · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/15-traffic-light.html): Model a traffic light with an enum and attach behavior to each variant.
+- [16 · Option and Result Branching · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/16-option-result-branching.html): Combine `Option` and `Result` values and branch on every outcome explicitly.
+- [17 · Enum Destructuring Drills · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/17-enum-destructuring.html): Pull data out of enum variants, structs and tuples with patterns.
+- [18 · Refactor Nested Ifs into `match` · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/18-nested-if-to-match.html): Replace a deeply nested `if` tree with a flat `match` using guards and `let ... else`.
+- [19 · Word Frequency Counter · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/19-word-frequency.html): Count how often each word appears in a text and report the most common ones.
+- [20 · Grade Tracker · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/20-grade-tracker.html): Store grades per student and compute averages and letter grades.
+- [21 · Duplicate Remover · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/21-duplicate-remover.html): Remove and detect duplicates while preserving the original order.
+- [22 · Inventory Manager · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/22-inventory.html): Manage stock levels in a `HashMap` with safe updates and reports.
+- [23 · Text Analyzer · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/23-text-analyzer.html): Compute statistics about a piece of text using `String`, `char` and collection APIs.
+- [24 · Safe File Reading · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/24-file-reading.html): Read and write files with `std::fs`, propagate I/O errors with `?`, and recover gracefully from a missing file.
+- [25 · Parsing with `Result` · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/25-parsing.html): Turn untrusted strings into typed values, propagating or converting errors instead of panicking.
+- [26 · Signup Form Validation · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/26-data-validation.html): Validate raw user input into a trusted type, reporting either the first error or every error.
+- [27 · Custom Error Type for a Config Loader · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/27-custom-errors.html): Design an application error enum that wraps lower-level errors so `?` works across different error types.
+- [28 · Generic Max · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/28-generic-max.html): Write generic functions that find the largest value in a pair and in a slice.
+- [29 · Printable Trait · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/29-printable-trait.html): Define a custom trait with a required method and a default method, implement it for several types, and use it through generics, `impl…
+- [30 · Shape Trait · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/30-shape-trait.html): Model geometric shapes behind a common trait and compute aggregate values over a heterogeneous collection.
+- [31 · Repository Abstraction · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/31-repository-abstraction.html): Design a generic `Repository<T>` trait and an in-memory implementation that works for any entity type with an id.
+- [32 · Reference-Returning APIs · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/32-reference-returning-apis.html): Write functions and structs that return borrowed data, using explicit lifetime annotations to describe which input the output borrows from.
+- [33 · Data Transforms · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/33-data-transforms.html): Replace manual loops with iterator chains to transform, combine and summarize data.
+- [34 · User Filtering · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/34-user-filtering.html): Query a list of users with iterator chains and reusable, composable closure-based filters.
+- [35 · Stats · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/35-stats.html): Compute descriptive statistics (mean, median, mode, variance, min/max) using iterators and `fold`, returning `Option`/`Result` instead of…
+- [36 · Word Processing · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/36-word-processing.html): Process text with iterator chains and build your own iterator types and adaptors.
+- [37 · Multi-Module Project · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/37-multi-module-project.html): Organize a mini bank library into a module tree with deliberate visibility, then map that tree onto a real Cargo project layout.
+- [38 · Unit Tests · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/38-unit-tests.html): Write a thorough unit-test suite for already-implemented functions, covering happy paths, edge cases, error values and expected panics.
+- [39 · Table-Driven Tests · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/39-table-driven-tests.html): Test a small expression calculator and a password checker with data tables, cover every error variant, and use the tests to find and fix…
+- [40 · Box Recursive List · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/40-box-recursive-list.html): Use `Box<T>` to build recursive data types: a cons list and an arithmetic expression tree.
+- [41 · Rc + RefCell Shared State · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/41-rc-refcell-shared-state.html): Model a joint bank account shared by several owners, and build a custom smart pointer with `Deref` and `Drop`.
+- [42 · Weak Tree · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/42-weak-tree.html): Build a parent/child tree where children own nothing upward, using `Weak<T>` to avoid reference cycles.
+- [43 · Parallel Counter · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/43-parallel-counter.html): Increment a shared counter from many threads safely, first with `Arc<Mutex<_>>`, then lock-free with `AtomicUsize`, and sum a slice in…
+- [44 · Producer / Consumer · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/44-producer-consumer.html): Pass messages from multiple producer threads to a consumer using `std::sync::mpsc` channels, both unbounded and bounded.
+- [45 · Worker Pool · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/45-worker-pool.html): Build a fixed-size thread pool that executes boxed closures from a shared job queue and shuts down gracefully when dropped.
+- [46 · Shared State Simulation · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/46-shared-state-simulation.html): Simulate concurrent bank transfers without data races or deadlocks, and recover from a poisoned mutex.
+- [47 · Async Timer · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/47-async-timer.html): Understand how futures, wakers, and executors fit together by writing a minimal `block_on` executor and a `TimerFuture` using only the…
+- [48 · Concurrent Requests · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/48-concurrent-requests.html): Run many simulated requests concurrently on a single thread with a hand-written `join_all`, and observe that total time ≈ the slowest…
+- [49 · Async API Client · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/49-async-api-client.html): Build an async API client over a fake in-memory HTTP transport, with timeouts (a select-like future) and retries with backoff.
+- [50 · Declarative Macros · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/50-declarative-macros.html): Write `macro_rules!` macros for collection literals and variadic `max!`/`min!` using recursion.
+- [51 · Repetition Macros · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/exercises/51-repetition-macros.html): Use macro repetitions to generate whole items: an enum with `Display`/`FromStr`, a config struct with defaults and getters, and a family of…
+
+## Levels
+- [Level 0 — Setup · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/00-setup.html): Rust projects are usually built with Cargo, Rust's official package manager and build tool. rustc compiles a single file directly, while…
+- [Level 1 — Rust Fundamentals · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/01-basics.html): Rust variables are immutable by default. You explicitly opt into mutability with mut. Rust's type system helps catch mistakes early and…
+- [Level 2 — Control Flow · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/02-control-flow.html): Control flow lets your program decide and repeat behavior. Rust's match is exhaustive, which means the compiler forces you to handle all…
+- [Level 3 — Functions · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/03-functions.html): Functions help organize logic into reusable units. In Rust, the last expression of a block can be an implicit return value.
+- [Level 4 — Ownership and Borrowing · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/04-ownership-borrowing.html): Ownership is Rust's core memory-safety model. Every value has one owner, and when ownership moves, the previous binding is no longer valid.…
+- [Level 5 — Structs and Enums · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/05-structs-enums.html): Structs model data; enums model a value that can be one of multiple variants.
+- [Level 6 — Pattern Matching · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/06-pattern-matching.html): Pattern matching lets you unpack and validate data in one clear step.
+- [Level 7 — Collections and Strings · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/07-collections.html): Collections store multiple values and often own their contents, so ownership rules still apply.
+- [Level 8 — Error Handling · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/08-error-handling.html): Rust distinguishes recoverable errors (Result) from unrecoverable failures (panic!).
+- [Level 9 — Generics, Traits and Lifetimes · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/09-generics-traits-lifetimes.html): Generics remove duplication, traits describe shared behavior, and lifetimes explain reference validity.
+- [Level 10 — Closures and Iterators · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/10-iterators-closures.html): Iterators transform data lazily and compositionally; closures capture surrounding context.
+- [Level 11 — Modules, Crates and Project Structure · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/11-modules-crates.html): Modules organize code; crates package code for reuse; workspaces manage multiple crates.
+- [Level 12 — Testing · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/12-testing.html): Tests lock expected behavior and make refactoring safer.
+- [Level 13 — Smart Pointers · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/13-smart-pointers.html): Smart pointers add ownership behaviors like shared ownership or runtime borrow checking.
+- [Level 14 — Concurrency · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/14-concurrency.html): Concurrency lets multiple tasks make progress, but shared state must be synchronized safely.
+- [Level 15 — Async Rust · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/15-async-rust.html): Async handles many waiting tasks efficiently without one OS thread per task.
+- [Level 16 — Macros · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/16-macros.html): Macros generate Rust code, reducing repetitive patterns.
+- [Level 17 — Advanced Rust · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/17-advanced-rust.html): Advanced Rust balances zero-cost abstractions with controlled low-level power when needed.
+- [Level 18 — Projects · Rust Study — Zero → Ninja](https://yisusvii.github.io/rust-study/levels/18-projects.html): Apply all previous levels in practical projects with increasing complexity.
