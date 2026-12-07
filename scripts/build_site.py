@@ -7,6 +7,7 @@ library only, so it runs anywhere Python 3.9+ is available.
 """
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import re
@@ -15,6 +16,9 @@ import sys
 import urllib.parse
 from dataclasses import dataclass, field
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import seo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -716,6 +720,11 @@ def build() -> int:
                              '<header class="page-head"><h1>404 — Page not found</h1><p class="lead">This page moved or '
                              f'never existed. Head back to the <a href="{SITE_BASE}index.html">roadmap</a>.</p></header>'))
     (DOCS / ".nojekyll").write_text("")
+    seo.process(argparse.Namespace(
+        docs=str(DOCS), base=SITE_BASE, name="Rust Study", slug=SITE_BASE.strip("/"), repo_url=REPO_URL,
+        og_image="assets/og.png",
+        description="Progressive, hands-on Rust course from zero to ninja: chapters, exercises, starter code "
+                    "and reference solutions."))
     print(f"Built {written} pages: {len(levels)} levels, {len(all_ex)} exercises -> docs/")
     missing = [e.stem for e in all_ex if not e.solution_path]
     if missing:
